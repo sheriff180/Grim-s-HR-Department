@@ -1,0 +1,11 @@
+[gd_scene load_steps=2 format=3 uid="uid://c4am0wcnyx4fs"]
+
+[ext_resource type="Texture2D" uid="uid://brvbygt7ddkua" path="res://sprites/mirror.png" id="1_5o7h0"]
+
+[node name="Mirror" type="Node2D"]
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+texture_filter = 3
+position = Vector2(37.5, 37.5)
+scale = Vector2(3.34375, 3.34375)
+texture = ExtResource("1_5o7h0")

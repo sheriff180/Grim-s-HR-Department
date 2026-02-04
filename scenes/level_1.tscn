@@ -1,0 +1,298 @@
+[gd_scene load_steps=12 format=3 uid="uid://dqll4njpm4mfk"]
+
+[ext_resource type="Script" uid="uid://cnou4lgs5bwcf" path="res://scenes/level_1.gd" id="1_5xbjy"]
+[ext_resource type="Texture2D" uid="uid://blgqwv8ut7qw6" path="res://sprites/empty_star.png" id="2_bswci"]
+[ext_resource type="PackedScene" uid="uid://c6hbmqherrfgt" path="res://scenes/client.tscn" id="3_rus8k"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_5xbjy"]
+bg_color = Color(1, 1, 1, 1)
+corner_radius_top_left = 16
+corner_radius_top_right = 16
+corner_radius_bottom_right = 16
+corner_radius_bottom_left = 16
+shadow_size = 6
+shadow_offset = Vector2(3.385, 0)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_rus8k"]
+bg_color = Color(0.21492869, 0.20874697, 0.58235186, 1)
+corner_radius_top_left = 16
+corner_radius_top_right = 16
+corner_radius_bottom_right = 16
+corner_radius_bottom_left = 16
+shadow_size = 5
+shadow_offset = Vector2(0, 4.92)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_4nkto"]
+bg_color = Color(0.21568628, 0.20784314, 0.5803922, 1)
+corner_radius_top_left = 16
+corner_radius_top_right = 16
+corner_radius_bottom_right = 16
+corner_radius_bottom_left = 16
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_rus8k"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_fcfvj"]
+bg_color = Color(0, 0, 0, 1)
+corner_radius_top_left = 16
+corner_radius_top_right = 16
+corner_radius_bottom_right = 16
+corner_radius_bottom_left = 16
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_pa8r4"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_pa8r4"]
+bg_color = Color(0.53333336, 0.03137255, 0.03137255, 1)
+corner_radius_top_left = 16
+corner_radius_top_right = 16
+corner_radius_bottom_right = 16
+corner_radius_bottom_left = 16
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_5xbjy"]
+
+[node name="GameManager" type="Node2D"]
+script = ExtResource("1_5xbjy")
+
+[node name="ColorRect" type="ColorRect" parent="."]
+offset_right = 1155.0
+offset_bottom = 653.0
+color = Color(0.972549, 0.84313726, 0.45882353, 1)
+
+[node name="ColorRect2" type="Panel" parent="."]
+offset_left = 425.0
+offset_top = 75.0
+offset_right = 1108.0
+offset_bottom = 596.0
+theme_override_styles/panel = SubResource("StyleBoxFlat_5xbjy")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="ColorRect2"]
+layout_mode = 0
+offset_left = 3.0
+offset_top = 12.0
+offset_right = 690.0
+offset_bottom = 537.0
+
+[node name="Control" type="Control" parent="."]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Control"]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 14.714001
+anchor_top = 5.563
+anchor_right = 20.497002
+anchor_bottom = 7.1740003
+offset_left = -547.56006
+offset_top = 40.479996
+offset_right = -421.88007
+offset_bottom = 244.03998
+theme_override_constants/separation = 15
+
+[node name="Button1" type="Button" parent="Control/VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_focus_color = Color(1, 1, 1, 1)
+theme_override_colors/font_pressed_color = Color(1, 1, 1, 1)
+theme_override_colors/font_hover_color = Color(1, 1, 1, 1)
+theme_override_font_sizes/font_size = 24
+theme_override_styles/normal = SubResource("StyleBoxFlat_rus8k")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_4nkto")
+theme_override_styles/hover = SubResource("StyleBoxFlat_rus8k")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_rus8k")
+text = "anvil"
+
+[node name="Button2" type="Button" parent="Control/VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_focus_color = Color(1, 1, 1, 1)
+theme_override_colors/font_pressed_color = Color(1, 1, 1, 1)
+theme_override_colors/font_hover_color = Color(1, 1, 1, 1)
+theme_override_font_sizes/font_size = 24
+theme_override_styles/normal = SubResource("StyleBoxFlat_rus8k")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_4nkto")
+theme_override_styles/hover = SubResource("StyleBoxFlat_rus8k")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_rus8k")
+text = "tap dance shoes"
+
+[node name="Button3" type="Button" parent="Control/VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_focus_color = Color(1, 1, 1, 1)
+theme_override_colors/font_pressed_color = Color(1, 1, 1, 1)
+theme_override_colors/font_hover_color = Color(1, 1, 1, 1)
+theme_override_font_sizes/font_size = 24
+theme_override_styles/normal = SubResource("StyleBoxFlat_rus8k")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_4nkto")
+theme_override_styles/hover = SubResource("StyleBoxFlat_rus8k")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_rus8k")
+text = "50 hour marathon"
+
+[node name="Button4" type="Button" parent="Control/VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_focus_color = Color(1, 1, 1, 1)
+theme_override_colors/font_pressed_color = Color(1, 1, 1, 1)
+theme_override_colors/font_hover_color = Color(1, 1, 1, 1)
+theme_override_font_sizes/font_size = 24
+theme_override_styles/normal = SubResource("StyleBoxFlat_rus8k")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_4nkto")
+theme_override_styles/hover = SubResource("StyleBoxFlat_rus8k")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_rus8k")
+text = "20 course meal with beverages"
+
+[node name="Stars" type="Node2D" parent="."]
+position = Vector2(978, 609)
+
+[node name="star1" type="Sprite2D" parent="Stars"]
+position = Vector2(-135, -67)
+scale = Vector2(0.103515595, 0.103515595)
+texture = ExtResource("2_bswci")
+
+[node name="star2" type="Sprite2D" parent="Stars"]
+position = Vector2(-82, -68)
+scale = Vector2(0.103515595, 0.103515595)
+texture = ExtResource("2_bswci")
+
+[node name="star3" type="Sprite2D" parent="Stars"]
+position = Vector2(-26, -68)
+scale = Vector2(0.103515595, 0.103515595)
+texture = ExtResource("2_bswci")
+
+[node name="star4" type="Sprite2D" parent="Stars"]
+position = Vector2(31, -67)
+scale = Vector2(0.103515595, 0.103515595)
+texture = ExtResource("2_bswci")
+
+[node name="star5" type="Sprite2D" parent="Stars"]
+position = Vector2(88, -66)
+scale = Vector2(0.103515595, 0.103515595)
+texture = ExtResource("2_bswci")
+
+[node name="file_design" type="Label" parent="."]
+offset_left = 845.0
+offset_top = 4.0
+offset_right = 1141.0
+offset_bottom = 61.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 41
+text = "Reapers report"
+
+[node name="file_no" type="Label" parent="file_design"]
+layout_mode = 0
+offset_left = -407.0
+offset_top = 81.0
+offset_right = -367.0
+offset_bottom = 104.0
+theme_override_colors/font_color = Color(0.6392157, 0.54901963, 0.42745098, 1)
+text = "CLIENT FILE#001"
+
+[node name="info" type="Label" parent="file_design"]
+layout_mode = 0
+offset_left = -405.0
+offset_top = 152.0
+offset_right = -76.0
+offset_bottom = 175.0
+theme_override_colors/font_color = Color(0.6392157, 0.54901963, 0.42745098, 1)
+text = "Age : 27| Occupation :mukbang enthusiast"
+
+[node name="client_name" type="Label" parent="file_design"]
+layout_mode = 1
+anchors_preset = 9
+anchor_bottom = 1.0
+offset_left = -406.0
+offset_top = 113.0
+offset_right = -214.0
+offset_bottom = 90.0
+grow_vertical = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 20
+text = "BOB FROM THE BAY"
+
+[node name="bg_info" type="Label" parent="file_design"]
+layout_mode = 0
+offset_left = -403.0
+offset_top = 191.0
+offset_right = -275.0
+offset_bottom = 214.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+text = "PREFERENCES:"
+
+[node name="Preferences" type="Label" parent="file_design"]
+layout_mode = 1
+anchors_preset = 9
+anchor_bottom = 1.0
+offset_left = -401.0
+offset_top = 228.0
+offset_right = -26.0
+offset_bottom = 205.0
+grow_vertical = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 15
+text = "Wants to go out with a bang! , a last dance perhaps?"
+
+[node name="feedback_t" type="Label" parent="file_design"]
+layout_mode = 0
+offset_left = -199.0
+offset_top = 272.0
+offset_right = -71.0
+offset_bottom = 304.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 23
+
+[node name="feedback" type="Label" parent="file_design"]
+layout_mode = 1
+anchors_preset = 9
+anchor_bottom = 1.0
+offset_left = -199.0
+offset_top = 316.0
+offset_right = 214.0
+offset_bottom = 404.0
+grow_vertical = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 15
+autowrap_mode = 3
+
+[node name="cli" type="Node2D" parent="."]
+
+[node name="client" parent="cli" instance=ExtResource("3_rus8k")]
+position = Vector2(547, 405)
+
+[node name="main_menu" type="Button" parent="."]
+offset_left = 11.0
+offset_top = 10.0
+offset_right = 115.0
+offset_bottom = 66.0
+theme_override_font_sizes/font_size = 19
+theme_override_styles/normal = SubResource("StyleBoxFlat_fcfvj")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_fcfvj")
+theme_override_styles/hover = SubResource("StyleBoxFlat_fcfvj")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_pa8r4")
+text = "Main Menu"
+
+[node name="next_client" type="Button" parent="."]
+offset_left = 471.0
+offset_top = 521.0
+offset_right = 669.1739
+offset_bottom = 574.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_font_sizes/font_size = 23
+theme_override_styles/normal = SubResource("StyleBoxFlat_pa8r4")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_pa8r4")
+theme_override_styles/hover = SubResource("StyleBoxFlat_pa8r4")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_5xbjy")
+text = "Next Client"
+
+[connection signal="increase_index" from="." to="cli/client" method="_on_game_manager_increase_index"]
+[connection signal="pressed" from="Control/VBoxContainer/Button1" to="." method="_on_button_pressed"]
+[connection signal="pressed" from="Control/VBoxContainer/Button2" to="." method="_on_button_2_pressed"]
+[connection signal="pressed" from="Control/VBoxContainer/Button3" to="." method="_on_submit_pressed"]
+[connection signal="pressed" from="Control/VBoxContainer/Button4" to="." method="_on_button_4_pressed"]
+[connection signal="cli_file" from="cli/client" to="." method="_on_client_cli_file"]
+[connection signal="pressed" from="main_menu" to="." method="_on_main_menu_pressed"]
+[connection signal="pressed" from="next_client" to="." method="_on_next_client_pressed"]

@@ -1,0 +1,13 @@
+[gd_scene load_steps=3 format=3 uid="uid://bb8wy4270uwhk"]
+
+[ext_resource type="Texture2D" uid="uid://t8v5tg6r2a22" path="res://sprites/bob.png" id="1_75wmj"]
+[ext_resource type="Script" uid="uid://dpsny88y13fxl" path="res://scenes/bob.gd" id="2_kf1ye"]
+
+[node name="client" type="Node2D"]
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+texture_filter = 3
+position = Vector2(-36.999996, -31.08773)
+scale = Vector2(4.625, 4.057018)
+texture = ExtResource("1_75wmj")
+script = ExtResource("2_kf1ye")

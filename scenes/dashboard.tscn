@@ -1,0 +1,108 @@
+[gd_scene load_steps=3 format=3 uid="uid://c0s3q18e7r3qt"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ogq65"]
+bg_color = Color(0.8901961, 0.7529412, 0.6, 1)
+corner_radius_top_left = 5
+corner_radius_top_right = 5
+corner_radius_bottom_right = 5
+corner_radius_bottom_left = 5
+expand_margin_left = 20.0
+expand_margin_top = 20.0
+expand_margin_right = 20.0
+expand_margin_bottom = 20.0
+
+[sub_resource type="LabelSettings" id="LabelSettings_23vhs"]
+font_size = 32
+font_color = Color(0, 0, 0, 1)
+outline_size = 2
+outline_color = Color(0, 0, 0, 1)
+
+[node name="Dashboard" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Background" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.10980392, 0.10980392, 0.10980392, 1)
+
+[node name="MarginContainer" type="MarginContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 30
+theme_override_constants/margin_top = 30
+theme_override_constants/margin_right = 30
+theme_override_constants/margin_bottom = 30
+
+[node name="SplitView" type="HBoxContainer" parent="MarginContainer"]
+layout_mode = 2
+
+[node name="LeftSidebar" type="VBoxContainer" parent="MarginContainer/SplitView"]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="RightWorkspace" type="VBoxContainer" parent="MarginContainer/SplitView"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_stretch_ratio = 2.0
+
+[node name="Label" type="Label" parent="MarginContainer/SplitView/RightWorkspace"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.53333336, 0.53333336, 0.53333336, 1)
+text = "CURRENT CLIENT"
+
+[node name="ClientFolder" type="PanelContainer" parent="MarginContainer/SplitView/RightWorkspace"]
+custom_minimum_size = Vector2(0, 500)
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_ogq65")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer/SplitView/RightWorkspace/ClientFolder"]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="MarginContainer/SplitView/RightWorkspace/ClientFolder/VBoxContainer"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.6392157, 0.54901963, 0.42745098, 1)
+text = "CLIENT FILE #G0RK5J"
+
+[node name="Label2" type="Label" parent="MarginContainer/SplitView/RightWorkspace/ClientFolder/VBoxContainer"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+text = "Brenda from Accounting"
+label_settings = SubResource("LabelSettings_23vhs")
+
+[node name="Label3" type="Label" parent="MarginContainer/SplitView/RightWorkspace/ClientFolder/VBoxContainer"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.33333334, 0.33333334, 0.33333334, 1)
+text = "Age: 80 | Competitive Napper"
+
+[node name="HSeparator" type="HSeparator" parent="MarginContainer/SplitView/RightWorkspace/ClientFolder/VBoxContainer"]
+layout_mode = 2
+
+[node name="Label4" type="Label" parent="MarginContainer/SplitView/RightWorkspace/ClientFolder/VBoxContainer"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.33333334, 0.33333334, 0.33333334, 1)
+text = "BACKGROUND;"
+
+[node name="RichTextLabel" type="RichTextLabel" parent="MarginContainer/SplitView/RightWorkspace/ClientFolder/VBoxContainer/Label4"]
+layout_mode = 1
+anchors_preset = -1
+anchor_right = 0.726
+anchor_bottom = 6.366
+offset_left = -3.0
+offset_top = 28.0
+offset_right = 170.92401
+offset_bottom = -40.418
+theme_override_colors/default_color = Color(0, 0, 0, 1)
+text = "Once won a participation trophy, but has since started replying-all professionally."
